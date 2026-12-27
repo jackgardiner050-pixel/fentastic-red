@@ -1,0 +1,7 @@
+FENtastic Red Helper - unofficial modified version of FENtastic Helper 0.6.20a
+by Tikipeter and Ivar Brandt. Upstream: https://github.com/ivarbrandt/script.fentastic.helper
+(commit fbb9975). Modified December 2026. Licence: GPL-2.0-only, as upstream.
+
+0.6.20.1
+- Changed add-on IDs and paths to script.fentastic.red.helper / skin.fentastic.red.
+  No functional change.

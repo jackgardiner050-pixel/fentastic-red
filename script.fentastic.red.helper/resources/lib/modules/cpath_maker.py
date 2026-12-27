@@ -13,10 +13,10 @@ Listitem = xbmcgui.ListItem
 max_widgets = 10
 
 settings_path = xbmcvfs.translatePath(
-    "special://profile/addon_data/script.fentastic.helper/"
+    "special://profile/addon_data/script.fentastic.red.helper/"
 )
 database_path = xbmcvfs.translatePath(
-    "special://profile/addon_data/script.fentastic.helper/cpath_cache.db"
+    "special://profile/addon_data/script.fentastic.red.helper/cpath_cache.db"
 )
 (
     movies_widgets_xml,

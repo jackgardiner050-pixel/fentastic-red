@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <includes>
   <include name="Changelog">
-    <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
+    <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic.red)][/COLOR][/B]
+- FENtastic Red: unofficial fork of FENtastic 1.0.25 by Ivar Brandt
+- Added Search support for Red Light (movies and TV shows)
+
+[B][COLOR accent_color]Version 1.0.25[/COLOR][/B]
 - Quick fix for landscape artwork
 
 [B][COLOR accent_color]Version 1.0.24[/COLOR][/B]

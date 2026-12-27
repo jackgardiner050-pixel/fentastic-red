@@ -1,0 +1,9 @@
+FENtastic Red - unofficial modified version of FENtastic 1.0.25 by Ivar Brandt
+Upstream: https://github.com/ivarbrandt/skin.fentastic (commit dd82215)
+Modified December 2026. Same licences as upstream; see LICENSE.txt.
+
+1.0.25.1
+- Added Red Light (plugin.video.redlight) as search provider 5: movies and TV shows.
+- The TRAKT Lists button on the search window opens Red's lists when Red is selected.
+- Red is offered in the provider cycle only while plugin.video.redlight is enabled.
+- Changed add-on ID to skin.fentastic.red and helper ID to script.fentastic.red.helper.

@@ -42,7 +42,7 @@ class RatingsService(xbmc.Monitor):
             ):
                 self.waitForAbort(2)
                 continue
-            if xbmc.getSkinDir() != "skin.fentastic":
+            if xbmc.getSkinDir() != "skin.fentastic.red":
                 self.waitForAbort(15)
                 continue
             api_key = self.get_infolabel("Skin.String(mdblist_api_key)")
